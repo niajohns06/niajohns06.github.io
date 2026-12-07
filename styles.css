@@ -1,0 +1,17 @@
+:root {
+--scarlet: #CC0000;
+--black: #111111;
+--white: #FFFFFF;
+--light-gray: #F5F5F5;
+ --dark-gray: #555555;
+
+
+ --font-heading: 'Oswald', sans-serif;
+ --font-body: 'Inter', sans-serif;
+
+ --spacing-sm: 1rem; 
+ --spacing-md: 2rem;
+ --spacing-lg: 4rem; 
+
+ --border-radius: 8px;
+}
