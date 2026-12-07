@@ -229,3 +229,31 @@ h3 {
     border-radius: var(--border-radius);
 
 }
+
+.education-section,
+.coursework-section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
+
+.education-section p {
+    margin-top: 1rem;
+}
+
+.coursework-list {
+    display: grid;
+    gap: 1rem;
+    list-style: none;
+    margin-top: 1.5rem;
+}
+
+.coursework-list li {
+    background-color: var(--black);
+    color: var(--white);
+    padding: 1rem;
+    border-radius: var(--border-radius);
+    border-left: 4px solid var(--scarlet);
+
+
+}
