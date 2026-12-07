@@ -257,3 +257,35 @@ h3 {
 
 
 }
+.project-links a {
+    background-color: var(--scarlet);
+    color: var(--white);
+    padding: 0.75rem 1rem;
+    border-radius: var(--border-radius);
+    text-decoration: none;
+    text-align: center;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.project-links a:hover {
+    background-color: var(--black);
+}
+.projects-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
+
+.projects-section h2 {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.project-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+
+}
