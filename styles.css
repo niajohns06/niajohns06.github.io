@@ -167,7 +167,7 @@ h3 {
 .contact-preview p {
     margin: 1rem 0 2rem;
 }
-site-footer {
+.site-footer {
     background-color: var(--black);
     color: var(--white);
     text-align: center;
@@ -189,5 +189,43 @@ site-footer {
     .project-grid {
         grid-template-columns: 1fr;
     }
+
+}
+.page-heading {
+    background-color: var(--black);
+    color: var(--white);
+    text-align: center;
+    padding: 4rem 2rem;
+}
+.page-heading p {
+    margin-top: 1rem;
+}
+
+.about-section,
+.skills-section,
+.career-section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
+
+.about-content p,
+.career-section p {
+    margin-top: 1rem;
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;
+    margin-top: 1.5rem;
+}
+
+.skills-list li {
+    background-color: var(--black);
+    color: var(--white);
+    padding: 10px 20px;
+    border-radius: var(--border-radius);
 
 }
