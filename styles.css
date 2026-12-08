@@ -317,3 +317,11 @@ h3 {
     background-color: var(--black);
 
 }
+.about-headshot {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    border-radius: var(--border-radius);
+    margin: 0 auto 2rem;
+}
